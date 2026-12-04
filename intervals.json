@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:34:58.082235",
+  "generated_at": "2026-12-04T07:22:54.552740",
   "version": "3.99",
   "script_hash": "dde0281c8875",
   "scan_hours": 72,
@@ -1169,6 +1169,61 @@
           "zone": 3,
           "training_load": 2.4587574,
           "decoupling": 0.5420844
+        }
+      ]
+    },
+    {
+      "activity_id": "i217881181",
+      "date": "2026-12-03",
+      "type": "VirtualRide",
+      "name": "Afternoon Cyclisme virtuel",
+      "interval_summary": [
+        "1x 5m10s 94bpm",
+        "1x 2m18s 99bpm",
+        "1x 2m35s 118bpm",
+        "1x 34m56s 136bpm",
+        "1x 5m2s 130bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "310s@94bpm",
+          "duration_secs": 310,
+          "avg_hr": 94,
+          "max_hr": 105,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "138s@99bpm",
+          "duration_secs": 138,
+          "avg_hr": 99,
+          "max_hr": 124,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "155s@118bpm",
+          "duration_secs": 155,
+          "avg_hr": 118,
+          "max_hr": 124,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "2096s@136bpm",
+          "duration_secs": 2096,
+          "avg_hr": 136,
+          "max_hr": 144,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "302s@130bpm",
+          "duration_secs": 302,
+          "avg_hr": 130,
+          "max_hr": 139,
+          "zone": 2
         }
       ]
     }
