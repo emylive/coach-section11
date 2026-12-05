@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T13:33:58.693431",
+    "last_updated": "2026-12-05T21:29:34.368950",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.99"
@@ -81,10 +81,10 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 45.8,
-        "delta_pct": null
+        "status": "green",
+        "value": 48.0,
+        "baseline_7d": 46.1,
+        "delta_pct": 4.1
       },
       "rhr": {
         "status": "green",
@@ -102,9 +102,9 @@
         "value": 1.04
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.77
+        "status": "green",
+        "value": 1.06,
+        "value_yesterday": 0.76
       },
       "tsb": {
         "status": "green",
@@ -112,10 +112,10 @@
       }
     },
     "signal_summary": {
-      "green": 3,
+      "green": 5,
       "amber": 1,
       "red": 0,
-      "unavailable": 2
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -125,7 +125,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 3 green, 1 amber (threshold 2), 0 red.",
+    "reason": "P3 green light. 5 green, 1 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -178,8 +178,8 @@
       "ctl": 41.12,
       "atl": 42.38,
       "tsb": -1.26,
-      "ramp_rate": 2.88,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ramp_rate": 0.67,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
       "eftp": 138.3,
@@ -233,7 +233,7 @@
     "current_metrics": {
       "weight_kg": 60.5,
       "resting_hr": 48,
-      "hrv": null,
+      "hrv": 48.0,
       "sleep_quality": 3,
       "sleep_hours": 6.82,
       "sleep_formatted": "6h49m",
@@ -254,7 +254,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 31,
+      "steps": 8658,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -266,13 +266,13 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.77,
-    "hrv_baseline_7d": 45.8,
+    "recovery_index": 1.06,
+    "recovery_index_yesterday": 0.76,
+    "hrv_baseline_7d": 46.1,
     "rhr_baseline_7d": 49,
-    "hrv_baseline_28d": 43.3,
+    "hrv_baseline_28d": 43.4,
     "rhr_baseline_28d": 51.1,
-    "latest_hrv": null,
+    "latest_hrv": 48.0,
     "latest_rhr": 48,
     "acwr": 1.04,
     "acwr_interpretation": "optimal",
@@ -285,7 +285,7 @@
     "multi_sport_detected": true,
     "strain": 287.0,
     "stress_tolerance": 3.2,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 3.0,
     "tss_7d_total": 319.0,
     "tss_28d_total": 1223.0,
     "zone_distribution_7d": {
@@ -565,9 +565,9 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.33,
+    "consistency_index": 0.4,
     "consistency_details": {
-      "planned_days": 6,
+      "planned_days": 5,
       "completed_days": 2,
       "matched_days": 2,
       "planned_dates": [
@@ -575,8 +575,7 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04",
-        "2026-12-05"
+        "2026-12-04"
       ],
       "completed_dates": [
         "2026-12-03",
@@ -596,11 +595,11 @@
         },
         "stream_2": {
           "planned_tss_delta": 1.34,
-          "hard_sessions_planned": 1,
+          "hard_sessions_planned": 0,
           "race_proximity": null,
-          "next_week_load": 0.77,
+          "next_week_load": 1.32,
           "plan_coverage_current_week": 0.4,
-          "plan_coverage_next_week": 1.2
+          "plan_coverage_next_week": 2.4
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -633,13 +632,13 @@
     "p_max": 500,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-05T13:33:58.692256",
+    "calculation_timestamp": "2026-12-05T21:29:34.367919",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 6,
       "activities_28d": 19,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 5,
       "ftp_history_days": {
         "indoor": 260,
         "outdoor": 260
@@ -1780,7 +1779,7 @@
       "date": "2026-12-05",
       "weight_kg": 60.5,
       "resting_hr": 48,
-      "hrv_rmssd": null,
+      "hrv_rmssd": 48.0,
       "hrv_sdnn": null,
       "sleep_hours": 6.82,
       "sleep_formatted": "6h49m",
@@ -1805,7 +1804,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 31,
+      "steps": 8658,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1818,20 +1817,20 @@
   ],
   "planned_workouts": [
     {
-      "id": 164183476,
-      "date": "2026-12-05",
-      "name": "RUN-THR-001 Cruise Intervals",
+      "id": 164645085,
+      "date": "2026-12-06",
+      "name": "Trail dimanche avec les copines Z1-Z2 (1h30)",
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 65,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
-      "workout_summary": "15m | 4\u00d76m / 2m rec | 13m",
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
       "has_terrain": false,
-      "description": "- Warmup 15m Z1 Pace\n\nMain Set 4x\n- Threshold 6m Z4 Pace\n- Easy jog 2m Z1 Pace\n\n- Cooldown 13m Z1 Pace"
+      "description": "Trail facile : plafond 145 bpm, marche dans les c\u00f4tes, bois et mange avant d'avoir soif. Si la VFC du matin est rouge (40 ou moins) ou la nuit tr\u00e8s courte : 1h maximum, tout en Z1.\n\n- Warmup 10m Z1 HR\n- 1h10m Z1-Z2 HR\n- Cooldown 10m Z1 HR"
     },
     {
-      "id": 164183478,
+      "id": 164647354,
       "date": "2026-12-06",
       "name": "RIDE-END-004 Long Endurance",
       "type": "WORKOUT",
@@ -1841,10 +1840,36 @@
       "duration_formatted": "50m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "- Warmup 15m 55%\n- Endurance 20m 65-72%\n- Cooldown 15m 50%"
+      "description": "- Warmup 15m 55%\n- Fond 20m 65-72%\n- Cooldown 15m 50%"
     },
     {
-      "id": 164183479,
+      "id": 164645087,
+      "date": "2026-12-07",
+      "name": "Callisth\u00e9nie 30 min (semaine all\u00e9g\u00e9e)",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Callisth\u00e9nie douce, sans retenir ton souffle ni forcer sur le ventre. Stop si douleur bassin ou hanche.\n\u00c9chauffement 5 min : mobilit\u00e9 hanches, \u00e9paules, cercles de bassin.\n3 tours, 45 s de repos entre les tours : squats x12, pont fessier x12, pompes inclin\u00e9es x8-10, planche 30 s, planche lat\u00e9rale 20 s par c\u00f4t\u00e9, bird-dog x8 par c\u00f4t\u00e9.\nRetour au calme 5 min : \u00e9tirements doux."
+    },
+    {
+      "id": 164645091,
+      "date": "2026-12-08",
+      "name": "Natation 40 min : crawl continu (blocs de 5 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 28,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": "8m | 4\u00d75m / 30s rec | 6m | 4m",
+      "has_terrain": false,
+      "description": "Crawl facile, tu dois pouvoir parler. Respiration bilat\u00e9rale, nage allong\u00e9e. \u00c9ducatifs en fin de s\u00e9ance.\n\n- Warmup 8m Z1 Pace\n\nMain Set 4x\n- 5m Z2 Pace\n- Rest 30s\n\n- Technique 6m Z1 Pace\n- Cooldown 4m Z1 Pace"
+    },
+    {
+      "id": 164647356,
       "date": "2026-12-08",
       "name": "RIDE-END-002 Endurance Builder",
       "type": "WORKOUT",
@@ -1854,10 +1879,23 @@
       "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "- Warmup 15m 55%\n- Endurance 5m 65%\n- Endurance 5m 70%\n- Cooldown 5m 50%"
+      "description": "- Warmup 15m 55%\n- Fond 5m 65%\n- Fond 5m 70%\n- Cooldown 5m 50%"
     },
     {
-      "id": 164183480,
+      "id": 164645093,
+      "date": "2026-12-09",
+      "name": "Footing 30 min Z1-Z2",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 28,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Footing facile : plafond 145 bpm, marche d\u00e8s que la FC d\u00e9passe. L'allure ne compte pas. Seule sortie de course de la semaine hors trail.\n\n- Warmup 5m Z1 HR\n- 22m Z2 HR\n- Cooldown 3m Z1 HR"
+    },
+    {
+      "id": 164647359,
       "date": "2026-12-09",
       "name": "RUN-END-002 Aerobic Base Run",
       "type": "WORKOUT",
@@ -1867,10 +1905,23 @@
       "duration_formatted": "1h",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "- Warmup 10m Z1 Pace\n- Endurance 40m Z2 Pace\n- Cooldown 10m Z1 Pace"
+      "description": "- Warmup 10m Z1 Pace\n- Fond 40m Z2 Pace\n- Cooldown 10m Z1 Pace"
     },
     {
-      "id": 164183481,
+      "id": 164645100,
+      "date": "2026-12-10",
+      "name": "Natation 40 min : crawl continu (blocs de 7 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 29,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": "8m | 3\u00d77m / 40s rec | 5m | 4m",
+      "has_terrain": false,
+      "description": "Crawl facile, blocs plus longs. Effort conversationnel, rythme r\u00e9gulier.\n\n- Warmup 8m Z1 Pace\n\nMain Set 3x\n- 7m Z2 Pace\n- Rest 40s\n\n- Technique 5m Z1 Pace\n- Cooldown 4m Z1 Pace"
+    },
+    {
+      "id": 164647361,
       "date": "2026-12-10",
       "name": "SWIM-CSS-002 CSS 10x100",
       "type": "WORKOUT",
@@ -1883,7 +1934,20 @@
       "description": "- Warmup 5m Z1 Pace\n- 20m Z2 Pace\n- Cooldown 5m Z1 Pace"
     },
     {
-      "id": 164183482,
+      "id": 164645106,
+      "date": "2026-12-11",
+      "name": "V\u00e9lo endurance Z2 1h15",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Pas de seuil cette semaine. Cadence 80-85 rpm au moins en c\u00f4te, petit braquet. Pas de c\u00f4te raide sur les r\u00e9cups.\n\n- Warmup 10m Z1 HR\n- 55m Z2 HR\n- Cooldown 10m Z1 HR"
+    },
+    {
+      "id": 164647363,
       "date": "2026-12-11",
       "name": "RIDE-THR-002 Threshold Builder",
       "type": "WORKOUT",
@@ -1893,10 +1957,10 @@
       "duration_formatted": "1h30m",
       "workout_summary": "15m @85W | 5m @116W | 5m @85W | 4\u00d78m @155W / 4m rec | 10m @100W | 7m @77W",
       "has_terrain": false,
-      "description": "- Warmup 15m 55%\n- Prep 5m ramp 60%-90%\n- Recovery 5m 55%\n\nMain Set 4x\n- Threshold 8m 100%\n- Recovery 4m 55%\n\n- Endurance 10m 65%\n- Cooldown 7m 50%"
+      "description": "- Warmup 15m 55%\n- Prep 5m ramp 60%-90%\n- Recup 5m 55%\n\nMain Set 4x\n- Seuil 8m 100%\n- Recup 4m 55%\n\n- Fond 10m 65%\n- Cooldown 7m 50%"
     },
     {
-      "id": 164183483,
+      "id": 164647365,
       "date": "2026-12-12",
       "name": "RUN-THR-002 Threshold Builder",
       "type": "WORKOUT",
@@ -1906,10 +1970,23 @@
       "duration_formatted": "1h",
       "workout_summary": "15m | 3\u00d710m / 3m rec | 6m",
       "has_terrain": false,
-      "description": "- Warmup 15m Z1 Pace\n\nMain Set 3x\n- Threshold 10m Z4 Pace\n- Easy jog 3m Z1 Pace\n\n- Cooldown 6m Z1 Pace"
+      "description": "- Warmup 15m Z1 Pace\n\nMain Set 3x\n- Seuil 10m Z4 Pace\n- Easy jog 3m Z1 Pace\n\n- Cooldown 6m Z1 Pace"
     },
     {
-      "id": 164183486,
+      "id": 164645111,
+      "date": "2026-12-13",
+      "name": "Trail dimanche Z1-Z2 (1h30)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 65,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Dernier jour de la semaine all\u00e9g\u00e9e. Plafond 145 bpm, marche dans les c\u00f4tes, hydratation r\u00e9guli\u00e8re (environ 1,2 L/h de sueur). Si VFC rouge ou nuit courte : 1h, Z1.\n- Warmup 10m Z1 HR\n- 1h10m Z1-Z2 HR"
+    },
+    {
+      "id": 164647368,
       "date": "2026-12-13",
       "name": "RIDE-END-004 Long Endurance",
       "type": "WORKOUT",
@@ -1919,10 +1996,35 @@
       "duration_formatted": "50m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- Warmup 15m 55%\n- Endurance 20m 65-72%\n- Cooldown 15m 50%"
+      "description_preview": "- Warmup 15m 55%\n- Fond 20m 65-72%\n- Cooldown 15m 50%"
     },
     {
-      "id": 164183487,
+      "id": 164645293,
+      "date": "2026-12-14",
+      "name": "Callisth\u00e9nie 30 min",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Callisth\u00e9nie douce, sans retenir ton souffle ni forcer sur le ventre. Stop si douleur bassin ou hanche.\n\u00c9chauffement 5 min : mobilit\u00e9 hanches, \u00e9paules, cercles de bassin.\n3 tours, 45 s de repos entre les tours : squats x12, pont fessier x12, pompes inclin\u00e9es x8-10, planche 30 s, planche lat\u00e9rale 20 s par c\u00f4t\u00e9, bird-dog x8 par c\u00f4t\u00e9."
+    },
+    {
+      "id": 164645291,
+      "date": "2026-12-15",
+      "name": "Natation 45 min : crawl continu (blocs de 10 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 31,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": "8m | 2\u00d710m / 1m rec | 10m | 5m",
+      "has_terrain": false
+    },
+    {
+      "id": 164647372,
       "date": "2026-12-15",
       "name": "RIDE-END-003 Progressive Endurance",
       "type": "WORKOUT",
@@ -1932,10 +2034,23 @@
       "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- Warmup 10m 55%\n- Endurance 5m 65%\n- Endurance 5m 70%"
+      "description_preview": "- Warmup 10m 55%\n- Fond 5m 65%\n- Fond 5m 70%"
     },
     {
-      "id": 164183488,
+      "id": 164645294,
+      "date": "2026-12-16",
+      "name": "V\u00e9lo endurance Z2 45 min",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 25,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Cadence 80-85 rpm au moins, petit braquet en c\u00f4te.\n- Warmup 8m Z1 HR\n- 30m Z2 HR"
+    },
+    {
+      "id": 164647371,
       "date": "2026-12-16",
       "name": "RUN-END-003 Long Aerobic Run",
       "type": "WORKOUT",
@@ -1945,10 +2060,22 @@
       "duration_formatted": "1h",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- Warmup 10m Z1 Pace\n- Endurance 40m Z2 Pace\n- Cooldown 10m Z1 Pace"
+      "description_preview": "- Warmup 10m Z1 Pace\n- Fond 40m Z2 Pace\n- Cooldown 10m Z1 Pace"
     },
     {
-      "id": 164183489,
+      "id": 164645295,
+      "date": "2026-12-17",
+      "name": "Natation 45 min : crawl continu (blocs de 12 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 33,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": "8m | 2\u00d712m / 1m rec | 6m | 5m",
+      "has_terrain": false
+    },
+    {
+      "id": 164647373,
       "date": "2026-12-17",
       "name": "SWIM-CSS-003 CSS 6x200",
       "type": "WORKOUT",
@@ -1961,7 +2088,20 @@
       "description_preview": "- Warmup 5m Z1 Pace\n- 20m Z2 Pace\n- Cooldown 5m Z1 Pace"
     },
     {
-      "id": 164183490,
+      "id": 164645297,
+      "date": "2026-12-18",
+      "name": "Footing 30 min Z1-Z2",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 28,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Footing facile : plafond 145 bpm, marche d\u00e8s que la FC d\u00e9passe. L'allure ne compte pas. Seule sortie de course de la semaine hors trail.\n- Warmup 5m Z1 HR\n- 22m Z2 HR"
+    },
+    {
+      "id": 164647377,
       "date": "2026-12-18",
       "name": "RIDE-THR-003 Threshold Progression",
       "type": "WORKOUT",
@@ -1973,7 +2113,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183491,
+      "id": 164645301,
+      "date": "2026-12-19",
+      "name": "V\u00e9lo endurance Z2 1h15",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Cadence 80-85 rpm au moins, petit braquet en c\u00f4te. Bois r\u00e9guli\u00e8rement (environ 1,2 L/h de sueur).\n- Warmup 10m Z1 HR\n- 55m Z2 HR"
+    },
+    {
+      "id": 164647380,
       "date": "2026-12-19",
       "name": "RUN-THR-003 Threshold Progression",
       "type": "WORKOUT",
@@ -1985,7 +2138,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183493,
+      "id": 164645300,
+      "date": "2026-12-20",
+      "name": "Trail dimanche Z1-Z2 (1h45)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 76,
+      "duration_hours": 1.75,
+      "duration_formatted": "1h45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Trail facile : plafond 145 bpm, marche dans les c\u00f4tes, hydratation r\u00e9guli\u00e8re. Si VFC rouge ou nuit courte : 1h, Z1.\n- Warmup 10m Z1 HR\n- 1h25m Z1-Z2 HR"
+    },
+    {
+      "id": 164647383,
       "date": "2026-12-20",
       "name": "RIDE-END-004 Long Endurance",
       "type": "WORKOUT",
@@ -1995,10 +2161,48 @@
       "duration_formatted": "50m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- Warmup 15m 55%\n- Endurance 20m 65-72%\n- Cooldown 15m 50%"
+      "description_preview": "- Warmup 15m 55%\n- Fond 20m 65-72%\n- Cooldown 15m 50%"
     },
     {
-      "id": 164183494,
+      "id": 164645365,
+      "date": "2026-12-21",
+      "name": "Callisth\u00e9nie 30 min",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Callisth\u00e9nie douce, sans retenir ton souffle ni forcer sur le ventre. Stop si douleur bassin ou hanche.\n\u00c9chauffement 5 min : mobilit\u00e9 hanches, \u00e9paules, cercles de bassin.\n3 tours, 45 s de repos entre les tours : squats x12, pont fessier x12, pompes inclin\u00e9es x8-10, planche 30 s, planche lat\u00e9rale 20 s par c\u00f4t\u00e9, bird-dog x8 par c\u00f4t\u00e9."
+    },
+    {
+      "id": 164645368,
+      "date": "2026-12-22",
+      "name": "Natation 45 min : crawl continu (blocs de 14 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 34,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": "6m | 2\u00d714m / 1m rec | 5m | 4m",
+      "has_terrain": false
+    },
+    {
+      "id": 164645369,
+      "date": "2026-12-23",
+      "name": "V\u00e9lo endurance Z2 1h",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 34,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Cadence 80-85 rpm au moins, petit braquet en c\u00f4te.\n- Warmup 10m Z1 HR\n- 42m Z2 HR"
+    },
+    {
+      "id": 164647388,
       "date": "2026-12-23",
       "name": "RUN-REC-001 Easy Recovery Run",
       "type": "WORKOUT",
@@ -2011,7 +2215,19 @@
       "description_preview": "- Easy run 55m Z1 Pace"
     },
     {
-      "id": 164183495,
+      "id": 164645371,
+      "date": "2026-12-24",
+      "name": "Natation 40 min : crawl continu (blocs de 8 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 30,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": "8m | 3\u00d78m / 40s rec | 6m",
+      "has_terrain": false
+    },
+    {
+      "id": 164647391,
       "date": "2026-12-24",
       "name": "SWIM-REC-002 Recovery Technique 1200",
       "type": "WORKOUT",
@@ -2024,7 +2240,20 @@
       "description_preview": "- Warmup 5m Z1 Pace\n- 20m Z2 Pace\n- Cooldown 5m Z1 Pace"
     },
     {
-      "id": 164183496,
+      "id": 164645370,
+      "date": "2026-12-25",
+      "name": "Footing 30 min Z1-Z2",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 28,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Footing facile : plafond 145 bpm, marche d\u00e8s que la FC d\u00e9passe. Si jour de f\u00eate charg\u00e9, d\u00e9place-le au lendemain.\n- Warmup 5m Z1 HR\n- 22m Z2 HR"
+    },
+    {
+      "id": 164647394,
       "date": "2026-12-25",
       "name": "RIDE-THR-008 Threshold Maintenance",
       "type": "WORKOUT",
@@ -2036,7 +2265,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183497,
+      "id": 164645372,
+      "date": "2026-12-26",
+      "name": "V\u00e9lo endurance Z2 1h15",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Cadence 80-85 rpm au moins, petit braquet en c\u00f4te. Bois r\u00e9guli\u00e8rement.\n- Warmup 10m Z1 HR\n- 55m Z2 HR"
+    },
+    {
+      "id": 164647397,
       "date": "2026-12-26",
       "name": "RUN-THR-004 Threshold Maintenance",
       "type": "WORKOUT",
@@ -2048,7 +2290,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183498,
+      "id": 164645373,
+      "date": "2026-12-27",
+      "name": "Trail dimanche Z1-Z2 (2h)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 88,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Trail facile : plafond 145 bpm, marche dans les c\u00f4tes, hydratation r\u00e9guli\u00e8re (environ 1,2 L/h de sueur). Si VFC rouge ou nuit courte : 1h, Z1.\n- Warmup 10m Z1 HR\n- 1h40m Z1-Z2 HR"
+    },
+    {
+      "id": 164647400,
       "date": "2026-12-27",
       "name": "RIDE-END-001 Aerobic Foundation",
       "type": "WORKOUT",
@@ -2058,10 +2313,35 @@
       "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- Warmup 10m 55%\n- Endurance 10m 65%\n- Cooldown 10m 50%"
+      "description_preview": "- Warmup 10m 55%\n- Fond 10m 65%\n- Cooldown 10m 50%"
     },
     {
-      "id": 164183500,
+      "id": 164645374,
+      "date": "2026-12-28",
+      "name": "Callisth\u00e9nie 30 min",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": null,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Callisth\u00e9nie douce, sans retenir ton souffle ni forcer sur le ventre. Stop si douleur bassin ou hanche.\n\u00c9chauffement 5 min : mobilit\u00e9 hanches, \u00e9paules, cercles de bassin.\n3 tours, 45 s de repos entre les tours : squats x12, pont fessier x12, pompes inclin\u00e9es x8-10, planche 30 s, planche lat\u00e9rale 20 s par c\u00f4t\u00e9, bird-dog x8 par c\u00f4t\u00e9."
+    },
+    {
+      "id": 164645375,
+      "date": "2026-12-29",
+      "name": "Natation 45 min : crawl continu (blocs de 15 min)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 35,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": "6m | 2\u00d715m / 1m rec | 4m | 3m",
+      "has_terrain": false
+    },
+    {
+      "id": 164647403,
       "date": "2026-12-29",
       "name": "RIDE-VO2-001 VO2 Intro",
       "type": "WORKOUT",
@@ -2073,7 +2353,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183501,
+      "id": 164645380,
+      "date": "2026-12-30",
+      "name": "V\u00e9lo endurance Z2 1h15",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 43,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Sortie facile \u00e0 la FC : 142 bpm maximum (environ 86-116 W). Cadence 80-85 rpm au moins, petit braquet en c\u00f4te.\n- Warmup 10m Z1 HR\n- 55m Z2 HR"
+    },
+    {
+      "id": 164647406,
       "date": "2026-12-30",
       "name": "RUN-VO2-001 VO2 Intro",
       "type": "WORKOUT",
@@ -2085,7 +2378,20 @@
       "has_terrain": false
     },
     {
-      "id": 164183502,
+      "id": 164645377,
+      "date": "2026-12-31",
+      "name": "Natation 45 min : 20 min continues (rep\u00e8re 750 m)",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 32,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "20 min de crawl continu en effort facile : c'est l'\u00e9quivalent de ton 750 m de course. Note la distance parcourue, sans chercher la vitesse.\n- Warmup 10m Z1 Pace\n- 20m Z2 Pace"
+    },
+    {
+      "id": 164647408,
       "date": "2026-12-31",
       "name": "SWIM-CSS-002 CSS 10x100",
       "type": "WORKOUT",
@@ -2271,19 +2577,19 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 36,
-    "success": 19,
-    "patternA": 19,
+    "attempted": 56,
+    "success": 25,
+    "patternA": 25,
     "patternB": 0,
-    "bail_no_workout_doc": 0,
-    "bail_no_match": 17
+    "bail_no_workout_doc": 4,
+    "bail_no_match": 31
   },
   "weekly_summary": {
     "total_training_hours": 5.25,
     "total_training_formatted": "5h14m",
     "total_tss": 319,
     "activities_count": 6,
-    "avg_hrv": 45.8,
+    "avg_hrv": 46.1,
     "avg_resting_hr": 49.0
   },
   "race_calendar": {
