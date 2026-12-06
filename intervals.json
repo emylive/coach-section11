@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:51:56.847813",
+  "generated_at": "2026-12-06T18:57:47.660186",
   "version": "3.99",
   "script_hash": "dde0281c8875",
   "scan_hours": 72,
@@ -1092,6 +1092,149 @@
           "zone": 1,
           "training_load": 6.189993,
           "decoupling": 2.059298
+        }
+      ]
+    },
+    {
+      "activity_id": "i219119814",
+      "date": "2026-12-06",
+      "type": "TrailRun",
+      "name": "Trail dimanche avec les copines Z1-Z2 (1h30)",
+      "interval_summary": [
+        "1x 7m31s 8:07",
+        "6x 7m59s 8:10",
+        "2x 10m27s 11:07",
+        "1x 8m35s 9:05",
+        "1x 11m36s 11:43",
+        "2x 12m 12:51",
+        "1x 56s 8:12"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "451s@125bpm85rpm",
+          "duration_secs": 451,
+          "avg_hr": 125,
+          "max_hr": 137,
+          "avg_cadence": 84.64501,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 422,
+          "avg_hr": 146,
+          "max_hr": 155,
+          "avg_cadence": 85.91232,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 493,
+          "avg_hr": 150,
+          "max_hr": 160,
+          "avg_cadence": 84.46247,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "627s@156bpm75rpm",
+          "duration_secs": 645,
+          "avg_hr": 157,
+          "max_hr": 169,
+          "avg_cadence": 76.265114,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 485,
+          "avg_hr": 154,
+          "max_hr": 170,
+          "avg_cadence": 83.92371,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "515s@130bpm76rpm",
+          "duration_secs": 515,
+          "avg_hr": 130,
+          "max_hr": 142,
+          "avg_cadence": 76.37282,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "627s@156bpm75rpm",
+          "duration_secs": 609,
+          "avg_hr": 155,
+          "max_hr": 171,
+          "avg_cadence": 74.5574,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "696s@131bpm73rpm",
+          "duration_secs": 696,
+          "avg_hr": 131,
+          "max_hr": 153,
+          "avg_cadence": 72.77046,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "720s@149bpm65rpm",
+          "duration_secs": 723,
+          "avg_hr": 150,
+          "max_hr": 168,
+          "avg_cadence": 64.94467,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "720s@149bpm65rpm",
+          "duration_secs": 717,
+          "avg_hr": 148,
+          "max_hr": 171,
+          "avg_cadence": 64.68777,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 531,
+          "avg_hr": 148,
+          "max_hr": 163,
+          "avg_cadence": 78.527306,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 462,
+          "avg_hr": 148,
+          "max_hr": 155,
+          "avg_cadence": 85.82684,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "479s@150bpm84rpm",
+          "duration_secs": 478,
+          "avg_hr": 151,
+          "max_hr": 156,
+          "avg_cadence": 85.38284,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "56s@151bpm85rpm",
+          "duration_secs": 56,
+          "avg_hr": 151,
+          "max_hr": 154,
+          "avg_cadence": 85.30357,
+          "zone": 3
         }
       ]
     }
