@@ -1,36 +1,10 @@
 {
-  "generated_at": "2026-12-08T20:20:36.299110",
+  "generated_at": "2026-12-09T04:55:32.987043",
   "version": "3.99",
   "script_hash": "dde0281c8875",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i214188199",
-      "date": "2026-11-24",
-      "type": "TrailRun",
-      "name": "Evening Trail",
-      "interval_summary": [
-        "1x 79s 65bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "79s@65bpm",
-          "duration_secs": 79,
-          "avg_hr": 65,
-          "max_hr": 73,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 74,
-          "max_hr": 74,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i214965588",
       "date": "2026-11-26",
