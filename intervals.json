@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:55:32.987043",
+  "generated_at": "2026-12-09T18:35:27.310100",
   "version": "3.99",
   "script_hash": "dde0281c8875",
   "scan_hours": 72,
@@ -1383,6 +1383,58 @@
           "zone": 2,
           "training_load": 8.158169,
           "decoupling": 13.442088
+        }
+      ]
+    },
+    {
+      "activity_id": "i220438502",
+      "date": "2026-12-09",
+      "type": "Run",
+      "name": "RUN-END-002 Aerobic Base Run",
+      "interval_summary": [
+        "1x 10m2s 7:19",
+        "1x 42m2s 7:44",
+        "1x 1m53s 7:47"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "602s@132w86rpm",
+          "duration_secs": 602,
+          "avg_power": 132,
+          "max_power": 188,
+          "avg_hr": 129,
+          "max_hr": 142,
+          "avg_cadence": 86.22629,
+          "zone": 1,
+          "training_load": 16.95227,
+          "decoupling": -0.41305056
+        },
+        {
+          "type": "WORK",
+          "label": "2522s@131w86rpm",
+          "duration_secs": 2522,
+          "avg_power": 131,
+          "max_power": 256,
+          "avg_hr": 144,
+          "max_hr": 163,
+          "avg_cadence": 86.01542,
+          "zone": 2,
+          "training_load": 68.705086,
+          "decoupling": 5.8932047
+        },
+        {
+          "type": "WORK",
+          "label": "113s@134w85rpm",
+          "duration_secs": 113,
+          "avg_power": 134,
+          "max_power": 177,
+          "avg_hr": 148,
+          "max_hr": 162,
+          "avg_cadence": 85.25664,
+          "zone": 2,
+          "training_load": 3.1873653,
+          "decoupling": -41.356094
         }
       ]
     }
