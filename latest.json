@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T16:55:37.838292",
+    "last_updated": "2026-12-17T20:52:21.246820",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.99"
@@ -104,7 +104,7 @@
       },
       "sleep": {
         "status": "green",
-        "hours": 7.32,
+        "hours": 7.35,
         "quality": 3
       },
       "acwr": {
@@ -118,7 +118,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -12.9
+        "value": -10.3
       }
     },
     "signal_summary": {
@@ -189,10 +189,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 45.2,
-      "atl": 58.12,
-      "tsb": -12.92,
-      "ramp_rate": 2.55,
+      "ctl": 44.63,
+      "atl": 54.93,
+      "tsb": -10.3,
+      "ramp_rate": 1.98,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -249,8 +249,8 @@
       "resting_hr": 52,
       "hrv": 36.0,
       "sleep_quality": 3,
-      "sleep_hours": 7.32,
-      "sleep_formatted": "7h19m",
+      "sleep_hours": 7.35,
+      "sleep_formatted": "7h21m",
       "sleep_score": 78.0,
       "fatigue": null,
       "soreness": null,
@@ -268,7 +268,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2441,
+      "steps": 5836,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -605,10 +605,10 @@
         },
         "stream_2": {
           "planned_tss_delta": 1.82,
-          "hard_sessions_planned": 3,
+          "hard_sessions_planned": 2,
           "race_proximity": null,
           "next_week_load": 1.23,
-          "plan_coverage_current_week": 1.6,
+          "plan_coverage_current_week": 1.2,
           "plan_coverage_next_week": 2.4
         },
         "data_quality": "good",
@@ -642,13 +642,13 @@
     "p_max": 498,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T16:55:37.837440",
+    "calculation_timestamp": "2026-12-17T20:52:21.245562",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 7,
       "activities_28d": 27,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 5,
       "ftp_history_days": {
         "indoor": 272,
         "outdoor": 272
@@ -1939,8 +1939,8 @@
       "resting_hr": 48,
       "hrv_rmssd": 53.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.29,
-      "sleep_formatted": "7h17m",
+      "sleep_hours": 7.3,
+      "sleep_formatted": "7h18m",
       "sleep_quality": 2,
       "sleep_score": 80.0,
       "mental_energy": null,
@@ -1978,8 +1978,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 48.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.2,
-      "sleep_formatted": "7h11m",
+      "sleep_hours": 8.77,
+      "sleep_formatted": "8h46m",
       "sleep_quality": 2,
       "sleep_score": 88.0,
       "mental_energy": null,
@@ -2017,8 +2017,8 @@
       "resting_hr": 48,
       "hrv_rmssd": 41.0,
       "hrv_sdnn": null,
-      "sleep_hours": 6.9,
-      "sleep_formatted": "6h53m",
+      "sleep_hours": 7.18,
+      "sleep_formatted": "7h11m",
       "sleep_quality": 3,
       "sleep_score": 78.0,
       "mental_energy": null,
@@ -2056,8 +2056,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 57.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.11,
-      "sleep_formatted": "7h6m",
+      "sleep_hours": 7.53,
+      "sleep_formatted": "7h32m",
       "sleep_quality": 3,
       "sleep_score": 77.0,
       "mental_energy": null,
@@ -2095,8 +2095,8 @@
       "resting_hr": 48,
       "hrv_rmssd": 49.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.6,
-      "sleep_formatted": "7h36m",
+      "sleep_hours": 7.77,
+      "sleep_formatted": "7h46m",
       "sleep_quality": 3,
       "sleep_score": 70.0,
       "mental_energy": null,
@@ -2134,8 +2134,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 48.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.29,
-      "sleep_formatted": "7h17m",
+      "sleep_hours": 7.45,
+      "sleep_formatted": "7h27m",
       "sleep_quality": 3,
       "sleep_score": 72.0,
       "mental_energy": null,
@@ -2173,8 +2173,8 @@
       "resting_hr": 52,
       "hrv_rmssd": 36.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.32,
-      "sleep_formatted": "7h19m",
+      "sleep_hours": 7.35,
+      "sleep_formatted": "7h21m",
       "sleep_quality": 3,
       "sleep_score": 78.0,
       "mental_energy": null,
@@ -2196,7 +2196,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 2441,
+      "steps": 5836,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2222,19 +2222,6 @@
       "description": "Crawl facile, blocs de 12 min. Respiration bilat\u00e9rale, rythme r\u00e9gulier.\n\n- Warmup 8m Z1 Pace\n\nMain Set 2x\n- 12m Z2 Pace\n- Rest 60s\n\n- Technique 6m Z1 Pace\n- Cooldown 5m Z1 Pace"
     },
     {
-      "id": 164647373,
-      "date": "2026-12-17",
-      "name": "SWIM-CSS-003 CSS 6x200",
-      "type": "WORKOUT",
-      "sport_type": "Swim",
-      "planned_tss": 24,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "- Warmup 5m Z1 Pace\n- 20m Z2 Pace\n- Cooldown 5m Z1 Pace"
-    },
-    {
       "id": 164645297,
       "date": "2026-12-18",
       "name": "Footing 30 min Z1-Z2",
@@ -2246,19 +2233,6 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "Footing facile : plafond 145 bpm, marche d\u00e8s que la FC d\u00e9passe. L'allure ne compte pas. Seule sortie de course de la semaine hors trail.\n\n- Warmup 5m Z1 HR\n- 22m Z2 HR\n- Cooldown 3m Z1 HR"
-    },
-    {
-      "id": 164647377,
-      "date": "2026-12-18",
-      "name": "RIDE-THR-003 Threshold Progression",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 110,
-      "duration_hours": 1.58,
-      "duration_formatted": "1h35m",
-      "workout_summary": "10m @85W | 5m @116W | 5m @85W | 2\u00d720m @153W / 8m rec | 14m @100W | 5m @77W",
-      "has_terrain": false,
-      "description": "- Warmup 10m 55%\n- Prep 5m ramp 60%-90%\n- Recup 5m 55%\n\nMain Set 2x\n- Seuil 20m 98-100%\n- Recup 8m 55%\n\n- Fond 14m 65%\n- Cooldown 5m 50%"
     },
     {
       "id": 164645301,
@@ -2843,12 +2817,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 48,
-    "success": 22,
-    "patternA": 22,
+    "attempted": 46,
+    "success": 21,
+    "patternA": 21,
     "patternB": 0,
     "bail_no_workout_doc": 2,
-    "bail_no_match": 26
+    "bail_no_match": 25
   },
   "weekly_summary": {
     "total_training_hours": 6.4,
