@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T15:27:53.698347",
+    "last_updated": "2026-12-19T19:13:22.985595",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.99"
@@ -93,8 +93,8 @@
         "delta_bpm": 2.7
       },
       "sleep": {
-        "status": "amber",
-        "hours": 6.2,
+        "status": "red",
+        "hours": 0.35,
         "quality": 3
       },
       "acwr": {
@@ -113,8 +113,8 @@
     },
     "signal_summary": {
       "green": 4,
-      "amber": 2,
-      "red": 0,
+      "amber": 1,
+      "red": 1,
       "unavailable": 0
     },
     "phase_context": {
@@ -135,7 +135,7 @@
         "cap_zone": null
       }
     },
-    "reason": "P2 signal count. 2 amber (sleep, tsb) >= threshold 2.",
+    "reason": "P2 signal count. 1 red (sleep), 1 amber (tsb).",
     "alarm_refs": []
   },
   "history": {
@@ -239,8 +239,8 @@
       "resting_hr": 52,
       "hrv": 45.0,
       "sleep_quality": 3,
-      "sleep_hours": 6.2,
-      "sleep_formatted": "6h12m",
+      "sleep_hours": 0.35,
+      "sleep_formatted": "21m",
       "sleep_score": 65.0,
       "fatigue": null,
       "soreness": null,
@@ -258,7 +258,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1064,
+      "steps": 2693,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -636,7 +636,7 @@
     "p_max": 498,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T15:27:53.697713",
+    "calculation_timestamp": "2026-12-19T19:13:22.984678",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2160,8 +2160,8 @@
       "resting_hr": 52,
       "hrv_rmssd": 45.0,
       "hrv_sdnn": null,
-      "sleep_hours": 6.2,
-      "sleep_formatted": "6h12m",
+      "sleep_hours": 0.35,
+      "sleep_formatted": "21m",
       "sleep_quality": 3,
       "sleep_score": 65.0,
       "mental_energy": null,
@@ -2183,7 +2183,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1064,
+      "steps": 2693,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
