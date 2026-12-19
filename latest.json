@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T20:53:28.672241",
+    "last_updated": "2026-12-19T00:00:02.890862",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.99"
@@ -87,8 +87,8 @@
     }
   ],
   "readiness_decision": {
-    "recommendation": "go",
-    "priority": 3,
+    "recommendation": "modify",
+    "priority": 2,
     "signals": {
       "hrv": {
         "status": "green",
@@ -104,12 +104,12 @@
       },
       "sleep": {
         "status": "amber",
-        "hours": 6.2,
+        "hours": 5.7,
         "quality": 3
       },
       "acwr": {
         "status": "green",
-        "value": 1.16
+        "value": 1.02
       },
       "ri": {
         "status": "green",
@@ -117,13 +117,13 @@
         "value_yesterday": 0.73
       },
       "tsb": {
-        "status": "green",
-        "value": -12.0
+        "status": "amber",
+        "value": -19.1
       }
     },
     "signal_summary": {
-      "green": 5,
-      "amber": 1,
+      "green": 4,
+      "amber": 2,
       "red": 0,
       "unavailable": 0
     },
@@ -134,8 +134,18 @@
       "modifier_applied": "default"
     },
     "race_week_defers": false,
-    "modification": null,
-    "reason": "P3 green light. 5 green, 1 amber (threshold 2), 0 red.",
+    "modification": {
+      "triggers": [
+        "sleep",
+        "tsb"
+      ],
+      "suggested_adjustments": {
+        "intensity": "reduce",
+        "volume": "reduce",
+        "cap_zone": null
+      }
+    },
+    "reason": "P2 signal count. 2 amber (sleep, tsb) >= threshold 2.",
     "alarm_refs": []
   },
   "history": {
@@ -179,10 +189,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 45.3,
-      "atl": 57.33,
-      "tsb": -12.03,
-      "ramp_rate": 3.56,
+      "ctl": 47.15,
+      "atl": 66.21,
+      "tsb": -19.06,
+      "ramp_rate": 4.72,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -239,8 +249,8 @@
       "resting_hr": 51,
       "hrv": 44.0,
       "sleep_quality": 3,
-      "sleep_hours": 6.2,
-      "sleep_formatted": "6h12m",
+      "sleep_hours": 5.7,
+      "sleep_formatted": "5h41m",
       "sleep_score": 66.0,
       "fatigue": null,
       "soreness": null,
@@ -278,20 +288,20 @@
     "rhr_baseline_28d": 49.8,
     "latest_hrv": 44.0,
     "latest_rhr": 51,
-    "acwr": 1.16,
+    "acwr": 1.02,
     "acwr_interpretation": "optimal",
-    "monotony": 1.54,
-    "monotony_interpretation": "normal (primary sport 0.92, total 1.54 inflated by multi-sport)",
+    "monotony": 1.12,
+    "monotony_interpretation": "normal (primary sport 0.7, total 1.12 inflated by multi-sport)",
     "primary_sport": "run",
-    "primary_sport_monotony": 0.92,
-    "primary_sport_tss_7d": 320.0,
-    "effective_monotony": 0.92,
+    "primary_sport_monotony": 0.7,
+    "primary_sport_tss_7d": 249.0,
+    "effective_monotony": 0.7,
     "multi_sport_detected": true,
-    "strain": 651.0,
-    "stress_tolerance": 4.2,
-    "load_recovery_ratio": 4.6,
-    "tss_7d_total": 423.0,
-    "tss_28d_total": 1453.0,
+    "strain": 394.0,
+    "stress_tolerance": 3.5,
+    "load_recovery_ratio": 3.9,
+    "tss_7d_total": 352.0,
+    "tss_28d_total": 1386.0,
     "zone_distribution_7d": {
       "z1_hours": 1.54,
       "z2_hours": 1.78,
@@ -393,18 +403,18 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-21",
+          "start": "2026-11-22",
           "end": "2026-12-18"
         },
         "previous_window": {
-          "start": "2026-10-24",
-          "end": "2026-11-20"
+          "start": "2026-10-25",
+          "end": "2026-11-21"
         },
         "anchors": {
           "5s": {
-            "current_watts": 436,
-            "previous_watts": 418,
-            "pct_change": 4.3
+            "current_watts": 410,
+            "previous_watts": 436,
+            "pct_change": -6.0
           },
           "60s": {
             "current_watts": 190,
@@ -418,27 +428,27 @@
           },
           "1200s": {
             "current_watts": 132,
-            "previous_watts": 116,
-            "pct_change": 13.8
+            "previous_watts": 123,
+            "pct_change": 7.3
           },
           "3600s": {
             "current_watts": 107,
-            "previous_watts": null,
-            "pct_change": null
+            "previous_watts": 98,
+            "pct_change": 9.2
           }
         },
-        "rotation_index": null,
+        "rotation_index": -11.2,
         "note": "Compares MMP at 5 anchor durations (5s neuromuscular, 60s anaerobic, 300s MAP, 1200s threshold, 3600s endurance) across two 28d windows. rotation_index = mean(5s,60s pct_change) - mean(1200s,3600s pct_change). Positive = sprint-biased gains, negative = endurance-biased. 300s excluded from rotation (transitional). Null when either window has fewer than 3 valid anchor durations."
       },
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-21",
+          "start": "2026-11-22",
           "end": "2026-12-18"
         },
         "previous_window": {
-          "start": "2026-10-24",
-          "end": "2026-11-20"
+          "start": "2026-10-25",
+          "end": "2026-11-21"
         },
         "anchors": {
           "60s": {
@@ -468,7 +478,7 @@
       "sustainability_profile": {
         "window": {
           "days": 42,
-          "start": "2026-11-07",
+          "start": "2026-11-08",
           "end": "2026-12-18"
         },
         "weight_kg": 60.3,
@@ -571,11 +581,10 @@
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 4,
+      "planned_days": 3,
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-12",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18"
@@ -596,11 +605,11 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 2.24,
+          "planned_tss_delta": 2.85,
           "hard_sessions_planned": 1,
           "race_proximity": null,
           "next_week_load": 1.14,
-          "plan_coverage_current_week": 1.0,
+          "plan_coverage_current_week": 0.8,
           "plan_coverage_next_week": 2.4
         },
         "data_quality": "good",
@@ -636,16 +645,16 @@
     "p_max": 498,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T20:53:28.671031",
+    "calculation_timestamp": "2026-12-19T00:00:02.890079",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 7,
       "activities_28d": 27,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 3,
       "ftp_history_days": {
-        "indoor": 273,
-        "outdoor": 273
+        "indoor": 274,
+        "outdoor": 274
       }
     }
   },
@@ -1363,7 +1372,7 @@
           "z7_time": 14
         }
       },
-      "has_intervals": true
+      "has_intervals": false
     },
     {
       "id": "i217887468",
@@ -1933,8 +1942,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 48.0,
       "hrv_sdnn": null,
-      "sleep_hours": 8.77,
-      "sleep_formatted": "8h46m",
+      "sleep_hours": 7.2,
+      "sleep_formatted": "7h11m",
       "sleep_quality": 2,
       "sleep_score": 88.0,
       "mental_energy": null,
@@ -1972,8 +1981,8 @@
       "resting_hr": 48,
       "hrv_rmssd": 41.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.18,
-      "sleep_formatted": "7h11m",
+      "sleep_hours": 6.9,
+      "sleep_formatted": "6h53m",
       "sleep_quality": 3,
       "sleep_score": 78.0,
       "mental_energy": null,
@@ -2011,8 +2020,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 57.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.53,
-      "sleep_formatted": "7h32m",
+      "sleep_hours": 7.11,
+      "sleep_formatted": "7h6m",
       "sleep_quality": 3,
       "sleep_score": 77.0,
       "mental_energy": null,
@@ -2050,8 +2059,8 @@
       "resting_hr": 48,
       "hrv_rmssd": 49.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.77,
-      "sleep_formatted": "7h46m",
+      "sleep_hours": 7.6,
+      "sleep_formatted": "7h36m",
       "sleep_quality": 3,
       "sleep_score": 70.0,
       "mental_energy": null,
@@ -2089,8 +2098,8 @@
       "resting_hr": 47,
       "hrv_rmssd": 48.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.45,
-      "sleep_formatted": "7h27m",
+      "sleep_hours": 7.29,
+      "sleep_formatted": "7h17m",
       "sleep_quality": 3,
       "sleep_score": 72.0,
       "mental_energy": null,
@@ -2128,8 +2137,8 @@
       "resting_hr": 52,
       "hrv_rmssd": 36.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.35,
-      "sleep_formatted": "7h21m",
+      "sleep_hours": 7.32,
+      "sleep_formatted": "7h19m",
       "sleep_quality": 3,
       "sleep_score": 78.0,
       "mental_energy": null,
@@ -2167,8 +2176,8 @@
       "resting_hr": 51,
       "hrv_rmssd": 44.0,
       "hrv_sdnn": null,
-      "sleep_hours": 6.2,
-      "sleep_formatted": "6h12m",
+      "sleep_hours": 5.7,
+      "sleep_formatted": "5h41m",
       "sleep_quality": 3,
       "sleep_score": 66.0,
       "mental_energy": null,
@@ -2809,12 +2818,24 @@
       "workout_summary": null,
       "has_terrain": false,
       "description_preview": "- Warmup 15m 55%\n- Prep 5m ramp 60%-90%\n- Recovery 5m 55%"
+    },
+    {
+      "id": 164183531,
+      "date": "2027-01-30",
+      "name": "RUN-TEM-002 Tempo Builder",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 61,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "15m | 2\u00d712m / 4m rec | 13m",
+      "has_terrain": false
     }
   ],
   "workout_summary_stats": {
-    "attempted": 46,
-    "success": 20,
-    "patternA": 20,
+    "attempted": 47,
+    "success": 21,
+    "patternA": 21,
     "patternB": 0,
     "bail_no_workout_doc": 2,
     "bail_no_match": 26
